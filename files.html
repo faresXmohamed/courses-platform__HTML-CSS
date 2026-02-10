@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Files</title>
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/normalize.css">
+    <link rel="stylesheet" href="css/framework.css">
+    <link rel="stylesheet" href="css/main.css">
+    <!-- Css -->
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap">
+    <!-- Font -->
+</head>
+<body>
+    <div class="page d-flex">
+        <div class="sidebar bg-white p-20 p-relative shadow-3">
+            <h3 class="txt-c p-relative mt-0">Elzero</h3>
+            <ul>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black red-6 p-10" href="index.html">
+                        <i class="fa-solid fa-chart-simple fa-fw"></i>
+                        <span>Dashboard</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black red-6 p-10" href="settings.html">
+                        <i class="fa-solid fa-sliders fa-fw"></i>
+                        <span>Settings</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black red-6 p-10" href="profile.html">
+                        <i class="fa-solid fa-address-card fa-fw"></i>
+                        <span>Profile</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black red-6 p-10" href="projects.html">
+                        <i class="fa-solid fa-diagram-project fa-fw"></i>
+                        <span>Projects</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black red-6 p-10" href="courses.html">
+                        <i class="fa-solid fa-book-bookmark fa-fw"></i>
+                        <span>courses</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black red-6 p-10" href="friends.html">
+                        <i class="fa-solid fa-user-group fa-fw"></i>
+                        <span>Friends</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="active d-flex align-center fs-14 c-black red-6 p-10" href="files.html">
+                        <i class="fa-solid fa-file fa-fw"></i>
+                        <span>Files</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="d-flex align-center fs-14 c-black red-6 p-10" href="plans.html">
+                        <i class="fa-solid fa-clipboard-list fa-fw"></i>
+                        <span>Plans</span>
+                    </a>
+                </li>
+            </ul>
+        </div>
+        <div class="content w-full">
+            <!-- START HEAD -->
+            <div class="head bg-white p-15 flex-between">
+                <div class="search p-relative">
+                    <input class="p-10" type="search" placeholder="Type A Keyword">
+                </div>
+                <div class="icon d-flex align-center">
+                    <span class="alarm p-relative">
+                        <i class="fa-regular fa-bell fa-lg"></i>
+                    </span>
+                    <img class="red-c" src="image/character5.jpeg">
+                </div>
+            </div>
+            <!-- End Head  -->
+            <h1 class="p-relative">Files</h1>
+            <div class="files-page d-flex m-20 gap-20">
+                <div class="file-stats p-20 bg-white red-10">
+                    <h2 class="mt-0 mb-15 txt-c-mobile">Files Statistics</h2>
+                    <div class="d-flex align-center border-eee p-10 red-6 mb-15 fs-13">
+                        <i class="fa-regular fa-file-pdf fa-lg blue flex-c c-blue icon"></i>
+                        <div class="info">
+                            <span>PDF Files</span>
+                            <span class="d-block c-gray mt-5">130 Files</span>
+                        </div>
+                        <div class="size c-gray">8.4GB</div>
+                    </div>
+                    <div class="d-flex align-center border-eee p-10 red-6 mb-15 fs-13">
+                        <i class="fa-regular fa-images fa-lg green flex-c c-green icon"></i>
+                        <div class="info">
+                            <span>Images</span>
+                            <span class="d-block c-gray mt-5">110 Files</span>
+                        </div>
+                        <div class="size c-gray">3.4GB</div>
+                    </div>
+                    <div class="d-flex align-center border-eee p-10 red-6 mb-15 fs-13">
+                        <i class="fa-regular fa-file-word fa-lg red flex-c c-red icon"></i>
+                        <div class="info">
+                            <span>Word Files</span>
+                            <span class="d-block c-gray mt-5">60 Files</span>
+                        </div>
+                        <div class="size c-gray">1.4GB</div>
+                    </div>
+                    <div class="d-flex align-center border-eee p-10 red-6 mb-15 fs-13">
+                        <i class="fa-solid fa-file-csv fa-lg orange flex-c c-orange icon"></i>
+                        <div class="info">
+                            <span>CSV Files</span>
+                            <span class="d-block c-gray mt-5">99 Files</span>
+                        </div>
+                        <div class="size c-gray">2.9GB</div>
+                    </div>
+                    <a class="upload c-white fs-13 red-6 d-block w-fit bg-blue" href="#">
+                        <i class="fa-solid fa-angles-up mr-10"></i>
+                        Upload
+                    </a>
+                </div>
+                <div class="files-content d-grid gap-20">
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                    <div class="file bg-white p-10 red-10">
+                        <i class="fa-solid fa-download c-gray p-absolute"></i>
+                        <div class="icon txt-c">
+                            <img class="mt-15 mb-15" src="image/logo.png">
+                        </div>
+                        <div class="txt-c mb-10 fs-14">my-file.pdf</div>
+                        <p class="c-gray fs-13">Fares</p>
+                        <div class="info flex-between mt-10 pt-10 fs-13 c-gray">
+                            <span>20/6/2023</span>
+                            <span>5.6MB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+<!-- 
+<label>
+<input class="toggle-checkbox" type="checkbox" type="checkbox" checked>
+<div class="toggle-switch"></div>
+</label>
+-->
